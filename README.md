@@ -30,6 +30,8 @@ Pair with https://github.com/in-rolls/mnrega
 
 
 
+<!-- adjacent:start -->
+
 ## 🔗 Adjacent Repositories
 
 - [in-rolls/mnrega](https://github.com/in-rolls/mnrega) — Scripts to scrape MNREGA R1, R3, R5, and R6 reports
@@ -37,3 +39,5 @@ Pair with https://github.com/in-rolls/mnrega
 - [in-rolls/electoral_rolls](https://github.com/in-rolls/electoral_rolls) — PDFs of Indian Electoral Rolls
 - [in-rolls/local_elections_bihar](https://github.com/in-rolls/local_elections_bihar) — Bihar panchayat elections: 2016 candidates and votes for six offices; 2021 mukhiya candidates, results, winners and seat reservations
 - [in-rolls/local_elections_entry](https://github.com/in-rolls/local_elections_entry) — Number of candidates for Sarpanch by state
+
+<!-- adjacent:end -->
