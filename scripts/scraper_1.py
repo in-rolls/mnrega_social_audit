@@ -1,21 +1,16 @@
-import os
 import time
-import re
 import gzip
 import logging
 from datetime import datetime
 from pathlib import Path
 
 import pandas as pd
-from selenium import webdriver
 from selenium.webdriver import Firefox
 from selenium.webdriver.firefox.options import Options
 from selenium.webdriver.support.ui import WebDriverWait, Select
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.common.exceptions import (
-    NoSuchElementException,
-    StaleElementReferenceException,
     TimeoutException,
     ElementClickInterceptedException
 )
