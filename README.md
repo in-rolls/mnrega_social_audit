@@ -35,10 +35,10 @@ Pair with https://github.com/in-rolls/mnrega
 ## 🔗 Adjacent Repositories
 
 - [in-rolls/mnrega](https://github.com/in-rolls/mnrega) — Scripts to scrape MNREGA R1, R3, R5, and R6 reports
+- [in-rolls/ror_bihar_2022](https://github.com/in-rolls/ror_bihar_2022) — Bihar Land Records \(2022\)
+- [in-rolls/rti](https://github.com/in-rolls/rti) — RTI
 - [in-rolls/electoral_rolls_parse_searchable](https://github.com/in-rolls/electoral_rolls_parse_searchable) — Parse Searchable Electoral Rolls
-- [in-rolls/electoral_rolls_parse_unsearchable](https://github.com/in-rolls/electoral_rolls_parse_unsearchable) — Parse Unsearchable Electoral Rolls
-- [in-rolls/electoral_rolls](https://github.com/in-rolls/electoral_rolls) — PDFs of Indian Electoral Rolls
-- [in-rolls/electoral_rolls_up_2023](https://github.com/in-rolls/electoral_rolls_up_2023) — Uttar Pradesh Electoral Rolls 2023
+- [in-rolls/secc](https://github.com/in-rolls/secc) — Socio-Economic Caste Census 2011
 
 _Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
 
